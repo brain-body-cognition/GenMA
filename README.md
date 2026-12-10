@@ -56,4 +56,4 @@ Try [GenMA Lab](https://brain-body-cognition.github.io/genma-lab/) to explore ex
 
 ## Citation and licence
 
-Lindsay, S. (2026). *GenMA: A Python Package for Generative Meta-Analysis* (v0.1.1) [Computer software]. See [CITATION.cff](CITATION.cff). Software: [MIT](LICENSE). Adapted research data and analytical outputs: [attribution and licences](DATA-ATTRIBUTION.md).
+Lindsay, S. (2026). *GenMA: A Python Package for Generative Meta-Analysis* (v0.1.1) [Computer software]. [https://doi.org/10.5281/zenodo.25061366](https://doi.org/10.5281/zenodo.25061366). Author ORCID: [0000-0002-0068-3468](https://orcid.org/0000-0002-0068-3468). See [CITATION.cff](CITATION.cff). Software: [MIT](LICENSE). Adapted research data and analytical outputs: [attribution and licences](DATA-ATTRIBUTION.md).
