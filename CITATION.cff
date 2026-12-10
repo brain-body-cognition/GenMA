@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use GenMA, please cite this software."
+title: "GenMA: A Python Package for Generative Meta-Analysis"
+type: software
+authors:
+  - family-names: Lindsay
+    given-names: Shane
+version: 0.1.1
+date-released: 2026-12-10
+license: MIT
+repository-code: "https://github.com/brain-body-cognition/GenMA"

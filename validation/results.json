@@ -1,0 +1,288 @@
+{
+  "seed": 20261210,
+  "archive_sha256": "dafdb90a4f9170d2ee5dbaffd180d63a1fd2b9a4741767a0a32ccb4dd50f4fb5",
+  "usable_rows": 344,
+  "holdout": {
+    "train_publications": 73,
+    "test_publications": 24,
+    "train_rows": 219,
+    "test_rows": 125,
+    "train_eta_mean": -2.7706586995519182,
+    "train_eta_sd": 1.194395782328032,
+    "models": {
+      "train_only": {
+        "mean_eta_log_score": -1.5097412226445197,
+        "sample_d_proxy_rmse": 0.26617118541270846
+      },
+      "shift_minus_1": {
+        "mean_eta_log_score": -2.0394264206756167,
+        "sample_d_proxy_rmse": 0.4132690566668418
+      },
+      "shift_plus_1": {
+        "mean_eta_log_score": -2.0049690700574754,
+        "sample_d_proxy_rmse": 0.2347704526188236
+      },
+      "narrow_half_sd": {
+        "mean_eta_log_score": -1.8113697419906505,
+        "sample_d_proxy_rmse": 0.26617118541270846
+      },
+      "fixed_r_half": {
+        "mean_eta_log_score": -29.33060334324601,
+        "sample_d_proxy_rmse": 0.21310159819266977
+      }
+    },
+    "test_publication_keys": [
+      "albrecht2016",
+      "algermissen2023",
+      "alister2023",
+      "bartsch2023",
+      "bavard2018",
+      "bogdanov2021",
+      "bolenz2021",
+      "castro-rodrigues2022",
+      "cataldo2022",
+      "chambon2020",
+      "collins2018",
+      "etzelEtAl2022",
+      "leng2021",
+      "lopez-gamundi2023",
+      "navidi2023",
+      "saeedpour2023",
+      "shahar2019",
+      "spektor2023",
+      "swart2017",
+      "szucs2023",
+      "thunberg2023",
+      "torres2023",
+      "watson2022",
+      "zwaanEtAl2018"
+    ]
+  },
+  "participant_geometry": {
+    "paired_equal_variance": [
+      {
+        "n": 8,
+        "kappa": 0.7745966692414834,
+        "t_coverage": 0.9509166666666666,
+        "eta_coverage": 0.95375,
+        "eta_mean": 0.0027765134917676483,
+        "eta_sd": 0.8076971612718263,
+        "approximate_eta_sd": 0.8128440884945094,
+        "eta_interval": [
+          -1.5840141583348326,
+          1.587257144767151
+        ]
+      },
+      {
+        "n": 20,
+        "kappa": 0.7745966692414834,
+        "t_coverage": 0.9485,
+        "eta_coverage": 0.95225,
+        "eta_mean": 0.0013889078948708241,
+        "eta_sd": 0.4706798159298686,
+        "approximate_eta_sd": 0.4711630046366099,
+        "eta_interval": [
+          -0.9222401066211708,
+          0.9169695631081196
+        ]
+      },
+      {
+        "n": 100,
+        "kappa": 0.7745966692414834,
+        "t_coverage": 0.9535,
+        "eta_coverage": 0.9504166666666667,
+        "eta_mean": 0.0008254218449644312,
+        "eta_sd": 0.20040703250849679,
+        "approximate_eta_sd": 0.2020270033776673,
+        "eta_interval": [
+          -0.3923901107947597,
+          0.3998329352582781
+        ]
+      }
+    ],
+    "within_compound_symmetry": [
+      {
+        "n": 8,
+        "kappa": 1.1832159566199232,
+        "t_coverage": 0.9476666666666667,
+        "eta_coverage": 0.9514166666666667,
+        "eta_mean": -0.05234800004691289,
+        "eta_sd": 0.7277134283028522,
+        "approximate_eta_sd": 0.7251318377431547,
+        "eta_interval": [
+          -1.566122327691005,
+          1.283827462265657
+        ]
+      },
+      {
+        "n": 20,
+        "kappa": 1.1832159566199232,
+        "t_coverage": 0.952,
+        "eta_coverage": 0.9471666666666667,
+        "eta_mean": -0.023419932057888213,
+        "eta_sd": 0.4268845580402476,
+        "approximate_eta_sd": 0.42308191589246924,
+        "eta_interval": [
+          -0.8798246958360335,
+          0.7988935474444846
+        ]
+      },
+      {
+        "n": 100,
+        "kappa": 1.1832159566199232,
+        "t_coverage": 0.9511666666666667,
+        "eta_coverage": 0.946,
+        "eta_mean": -0.004429379631475179,
+        "eta_sd": 0.184286260112541,
+        "approximate_eta_sd": 0.18197187805118764,
+        "eta_interval": [
+          -0.37158517272054353,
+          0.3536994699958642
+        ]
+      }
+    ],
+    "within_heldout_high_condition_number": [
+      {
+        "n": 8,
+        "kappa": 0.5430856510973303,
+        "t_coverage": 0.9484166666666667,
+        "eta_coverage": 0.9215833333333333,
+        "eta_mean": 0.003399907894064063,
+        "eta_sd": 0.7966381461373319,
+        "approximate_eta_sd": 0.7251318377431547,
+        "eta_interval": [
+          -1.6028995167040347,
+          1.5647191757364154
+        ]
+      },
+      {
+        "n": 20,
+        "kappa": 0.5430856510973303,
+        "t_coverage": 0.9503333333333334,
+        "eta_coverage": 0.9225,
+        "eta_mean": -0.0028353677762396625,
+        "eta_sd": 0.46789329546572855,
+        "approximate_eta_sd": 0.42308191589246924,
+        "eta_interval": [
+          -0.9181317405877975,
+          0.9227791235792384
+        ]
+      },
+      {
+        "n": 100,
+        "kappa": 0.5430856510973303,
+        "t_coverage": 0.9495,
+        "eta_coverage": 0.925,
+        "eta_mean": 0.0016415766338657176,
+        "eta_sd": 0.20024631812577573,
+        "approximate_eta_sd": 0.18197187805118764,
+        "eta_interval": [
+          -0.38955985759265255,
+          0.39472712725191966
+        ]
+      }
+    ]
+  },
+  "literatures": {
+    "12": {
+      "n_literatures": 30,
+      "genma_optimizer_success": 30,
+      "estimators": {
+        "genma": {
+          "bias": 0.002104391265469685,
+          "rmse": 0.06127263874270206
+        },
+        "genma_shift_minus": {
+          "bias": -0.0012829276622725815,
+          "rmse": 0.061131725919275945
+        },
+        "genma_shift_plus": {
+          "bias": 0.005290458129934883,
+          "rmse": 0.06182518085561024
+        },
+        "naive_t": {
+          "bias": 0.018938869292997682,
+          "rmse": 0.06990914180901649
+        },
+        "r_half": {
+          "bias": 0.19246905756444302,
+          "rmse": 0.21471272460683455
+        },
+        "observed_kappa_plugin": {
+          "bias": -0.02441522458845587,
+          "rmse": 0.062433248028408335
+        },
+        "oracle_kappa": {
+          "bias": -0.04254894537079505,
+          "rmse": 0.06245817180410341
+        }
+      }
+    },
+    "35": {
+      "n_literatures": 30,
+      "genma_optimizer_success": 30,
+      "estimators": {
+        "genma": {
+          "bias": 0.0031635876665657664,
+          "rmse": 0.049117286524851866
+        },
+        "genma_shift_minus": {
+          "bias": 0.0014363813649957127,
+          "rmse": 0.049532405594232776
+        },
+        "genma_shift_plus": {
+          "bias": 0.003316805459508195,
+          "rmse": 0.049773052179136794
+        },
+        "naive_t": {
+          "bias": 0.05765114621568432,
+          "rmse": 0.08314614587502016
+        },
+        "r_half": {
+          "bias": 0.24721645695700148,
+          "rmse": 0.2613335618319901
+        },
+        "observed_kappa_plugin": {
+          "bias": 0.01965656623661734,
+          "rmse": 0.059505330607463894
+        },
+        "oracle_kappa": {
+          "bias": -0.015016804114547309,
+          "rmse": 0.038038923069487286
+        }
+      }
+    }
+  },
+  "selection": {
+    "paired": {
+      "mu_true": 0.35,
+      "adjusted_grid_mu": 0.31999999999999995,
+      "unadjusted_grid_mu": 0.45000000000000007
+    },
+    "within_2x2": {
+      "mu_true": 0.35,
+      "adjusted_grid_mu": 0.36,
+      "unadjusted_grid_mu": 0.5700000000000001
+    }
+  },
+  "all_test_only_prior": {
+    "-1": {
+      "mean_mu": 0.2605932012631566,
+      "rmse": 0.14500782943292995
+    },
+    "0": {
+      "mean_mu": 0.41644556304060537,
+      "rmse": 0.06517705379414393
+    },
+    "1": {
+      "mean_mu": 0.6377204710932352,
+      "rmse": 0.2575575383130379
+    }
+  },
+  "informative_reporting": {
+    "truth": 0.35,
+    "known_report_mechanism_mu": 0.35,
+    "ignorable_reporting_mu": 0.35,
+    "n": 240
+  }
+}

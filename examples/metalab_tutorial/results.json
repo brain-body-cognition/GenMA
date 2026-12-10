@@ -1,0 +1,71 @@
+{
+  "source_url": "https://raw.githubusercontent.com/langcog/metalab/52626ac65c93436afe6a774615a24735e4c860d1/resources/csv/infant_directed_speech_preference.csv",
+  "source_sha256": "f1ed1215fed93b3a17474ef1b61340ad43ee3df6b3d2d36fd90a2834e8924d59",
+  "seed": 20261210,
+  "pymc": "6.4.0",
+  "draws_per_chain": 500,
+  "chains": 2,
+  "models": 36,
+  "particles": 36000,
+  "fast": {
+    "mu_hat": 0.48295614392355707,
+    "tau_hat": 0.3096502443337839,
+    "paired_median_kappa": 0.8582124549661503
+  },
+  "bayesian": {
+    "mu_mean": 0.2746708610331837,
+    "mu_lower": -0.00906870133624129,
+    "mu_upper": 0.7078818802206307,
+    "re_mu_mean": 0.4428519850129174,
+    "re_mu_lower": 0.09203963166459743,
+    "re_mu_upper": 0.7742937546987544,
+    "mu_conditional_mean": 0.39113092515274533,
+    "P_no_adjustment": 0.4942463818003791,
+    "P_selection": 0.20952543440923382,
+    "P_PET": 0.19718753779886505,
+    "P_PEESE": 0.09904064599152063
+  },
+  "probability_effect": 0.7037345047521082,
+  "probability_heterogeneity": 0.9198704734233991,
+  "tau_mean": 0.3385111769891283,
+  "tau_interval": [
+    0.0,
+    0.7093053005677825
+  ],
+  "prediction": {
+    "assurance": 0.5887962763608611,
+    "delta_interval": [
+      -0.6888577819057092,
+      0.31290597807915965,
+      1.1310590070438662
+    ],
+    "t_interval": [
+      -4.721724913528759,
+      1.8895499742284403,
+      7.785328851370971
+    ],
+    "p_significant_positive": 0.4843921812157335,
+    "p_significant_negative": 0.10440409514512758
+  },
+  "max_chain_log_ml_range": 0.2621123714314031,
+  "chain_summaries": [
+    {
+      "mu_mean": 0.27556693813765026,
+      "mu_interval": [
+        -0.016920938177750474,
+        0.7082927652524476
+      ],
+      "probability_effect": 0.7081106272403224,
+      "probability_heterogeneity": 0.9145013262159543
+    },
+    {
+      "mu_mean": 0.274840118650248,
+      "mu_interval": [
+        -0.008290516349231593,
+        0.7231975157351888
+      ],
+      "probability_effect": 0.699303319911308,
+      "probability_heterogeneity": 0.9253071776696232
+    }
+  ]
+}
