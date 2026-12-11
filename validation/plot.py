@@ -31,7 +31,7 @@ def title(ax, letter, name):
     ax.set_title(f"{letter}   {name}", loc="left", fontweight="bold", pad=12)
 
 def finish(fig, folder, stem):
-    for ext in ("png",):
+    for ext in ("png", "pdf"):
         fig.savefig(folder / f"{stem}.{ext}", dpi=300, bbox_inches="tight", pad_inches=.12)
     plt.close(fig)
 

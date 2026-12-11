@@ -16,6 +16,7 @@ from .power import (contrast_power, design_information, design_power,
 from .prediction import predict_replication
 from .reporting import censored_intervals
 from .diagnostics import fit_kappa_prior_sensitivity
+from .hard_bridge import select_hard_results, prepare_hard, fit_hard
 
 __all__ = [
     "simulate_study", "simulate_studies",
@@ -28,5 +29,5 @@ __all__ = [
     "gh_quad_nodes",
     "prepare_studies",
     "joint_loglik_np",
-    "fit_re_mle",
+    "fit_re_mle", "select_hard_results", "prepare_hard", "fit_hard",
 ]

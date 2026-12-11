@@ -1,18 +1,18 @@
 # GenMA — Generative Meta-Analysis
 
-GenMA models how scientific evidence is generated, from measurement and experimental design through statistical analysis, reporting and publication selection.
+GenMA is a Python framework for synthesising evidence by modelling how study results are generated. It brings experimental design, measurement, sampling, statistical reporting and publication selection into a common model of the scientific effect.
 
-The Python package currently focuses on synthesising experimental effects across independent-groups, repeated-measures and factorial designs.
+It supports one-degree-of-freedom contrasts in independent-groups, repeated-measures and factorial experiments, with tools for estimation, publication-bias adjustment and prediction.
 
 ## Why GenMA?
 
-Conventional meta-analysis starts with an effect-size estimate and its standard error. This simplifies data extraction and computation, but can obscure how experimental design and measurement precision affect the reported results.
+Conventional meta-analysis summarises each study by an effect-size estimate and its standard error. When experiments differ in design or in the statistics they report, this representation can obscure information about the magnitude of the effect and the precision with which it was measured.
 
 Consider two paired experiments with the same mean difference, condition SDs and sample size. The one with more strongly correlated condition scores has less variable difference scores, making the effect easier to detect. GenMA models this experimental sensitivity separately from the magnitude of the effect.
 
 ## How it works
 
-The population effect δ is expressed in reference outcome SDs. The sensitivity ratio κ is the contrast-error SD divided by that reference SD. For a given study effect, the signed *t* statistic follows a noncentral *t* distribution with noncentrality √*n*<sub>eff</sub> δ/κ.
+GenMA represents the underlying effect in reference outcome standard deviations and models experimental sensitivity separately. Study-level signed *t* statistics are modelled using their design-specific noncentral *t* sampling distributions. The model can also use incomplete statistical reports, such as a statement that an effect was significant.
 
 GenMA uses the statistics researchers actually report, such as t statistics, means, standard deviations and correlations. When covariance information is missing, the model accounts for uncertainty about experimental sensitivity. It offers a fast random-effects fit and a Bayesian ensemble that averages over effect, heterogeneity and publication-bias models. The same generative model supports participant-level simulation, power, sample-size planning and replication prediction.
 
@@ -28,19 +28,32 @@ source .venv/bin/activate
 python -m pip install -e .
 ```
 
-Estimate infants' preference for infant-directed speech from six studies in MetaLab:
+To install the packaged software without cloning the repository:
+
+```sh
+python -m pip install "https://github.com/brain-body-cognition/GenMA/releases/download/v0.2.0/genma-0.2.0-py3-none-any.whl"
+```
+
+The examples below use the files in the repository. Estimate infants' preference for infant-directed speech from six studies in MetaLab:
 
 ```python
 import pandas as pd
 from genma import fit_re_mle
 
 studies = pd.read_csv("examples/metalab_tutorial/studies.csv")
-fit = fit_re_mle(studies)
+fit = fit_re_mle(studies[["design", "n_eff", "df", "t", "khat"]])
 print(fit["mu_hat"], fit["tau_hat"])
-# 0.483, 0.310
 ```
 
-Both estimates are in reference outcome SDs: the pooled mean effect and between-study SD. Install `python -m pip install -e '.[bayesian,plots]'` to run the Bayesian examples and regenerate their figures.
+The pooled mean effect is 0.48 and the between-study SD is 0.31, both in reference outcome SDs. Install `python -m pip install -e '.[bayesian,plots]'` to run the Bayesian examples and regenerate their figures.
+
+## From study data to evidence synthesis
+
+A literature can contain original measurements from some experiments and only published statistical results from others. [HaRD (Harmonised Research Data)](https://github.com/brain-body-cognition/hard) provides a common way to store both, including the design, sample, measurements and provenance of each result.
+
+GenMA reads compatible study-level results in HaRD and writes its estimates and uncertainty to a new HaRD dataset. The synthesis can then be queried, combined with further evidence or used to generate figures, tables and manuscript results. When original participant data are available, researchers can first analyse those measurements and save the study results in HaRD.
+
+[The HaRD tutorial](docs/hard-roundtrip.md) demonstrates this workflow using paired and independent-group experiments, including incompletely reported results.
 
 ## Tutorials
 
@@ -52,8 +65,8 @@ Both estimates are in reference outcome SDs: the pooled mean effect and between-
 
 Try [GenMA Lab](https://brain-body-cognition.github.io/genma-lab/) to explore experimental design, publication selection and competing meta-analysis models interactively.
 
-[Data examples](docs/data.md) · [Sensitivity to design information](docs/sensitivity.md) · [Validation figures and tests](docs/validation.md) · [Roadmap](ROADMAP.md)
+[Data examples](docs/data.md) | [Sensitivity to design information](docs/sensitivity.md) | [Validation figures and tests](docs/validation.md)
 
 ## Citation and licence
 
-Lindsay, S. (2026). *GenMA: A Python Package for Generative Meta-Analysis* (v0.1.1) [Computer software]. [https://doi.org/10.5281/zenodo.25061366](https://doi.org/10.5281/zenodo.25061366). Author ORCID: [0000-0002-0068-3468](https://orcid.org/0000-0002-0068-3468). See [CITATION.cff](CITATION.cff). Software: [MIT](LICENSE). Adapted research data and analytical outputs: [attribution and licences](DATA-ATTRIBUTION.md).
+Cite GenMA using [CITATION.cff](CITATION.cff) and the [Zenodo software archive](https://doi.org/10.5281/zenodo.25061365). Author ORCID: [0000-0002-0068-3468](https://orcid.org/0000-0002-0068-3468). Software: [MIT](LICENSE). Adapted research data and analytical outputs: [attribution and licences](DATA-ATTRIBUTION.md).

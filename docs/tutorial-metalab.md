@@ -1,6 +1,8 @@
-# MetaLab: infant-directed speech preference
+# MetaLab: infant-directed speech preference (six-study numerical benchmark)
 
 Do infants look longer towards infant-directed speech (IDS) than adult-directed speech (ADS)? Six studies from the [MetaLab infant-directed speech preference dataset](https://langcog.github.io/metalab/explorer.html?dataset=idspref) compared looking times for these forms of speech. Some compared independent groups of infants, while others measured the same infants in both conditions. We estimate the average difference in looking time and variation between studies in reference outcome SDs, with positive differences indicating a preference for IDS. We also predict the probability that a future experiment will detect a preference.
+
+This numerical benchmark uses six studies with reconstructed effect-scale inputs. The [five-study HaRD example](hard-roundtrip.md) illustrates the same scientific question in the archive format, excluding Robertson et al. (2013) because pairing metadata in its frozen source copy are ambiguous. The examples use different subsets and should not have identical estimates.
 
 ## 1. Load the studies
 

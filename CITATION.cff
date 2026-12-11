@@ -6,8 +6,7 @@ authors:
   - family-names: Lindsay
     given-names: Shane
     orcid: "https://orcid.org/0000-0002-0068-3468"
-doi: "10.5281/zenodo.25061366"
-version: 0.1.1
-date-released: 2026-12-10
+version: 0.2.0
+date-released: 2026-12-11
 license: MIT
 repository-code: "https://github.com/brain-body-cognition/GenMA"

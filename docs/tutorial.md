@@ -97,11 +97,11 @@ The smooth curves show the continuous part of each probability distribution; the
 
 ## Reproduce the tutorial
 
-The complete [example script](../examples/tutorial.py) generates the study data from participant-level simulations, fits both estimators and saves the results, model weights, posterior and predictive draws. The 16-study input, simulation truth, numerical summaries and plots are saved in [examples/tutorial](../examples/tutorial/).
+The complete [example script](../examples/tutorial.py) generates the study data from participant-level simulations, fits both estimators and saves the results, model weights, posterior and predictive draws. The 16-study input, simulation truth and outputs are saved in [examples/tutorial](../examples/tutorial/).
 
 ```sh
 python examples/tutorial.py
-python examples/tutorial_plots.py  # regenerate plots after running the fit
+python examples/tutorial_plots.py  # regenerate plots from saved draws
 ```
 
 The two independent SMC chains gave model-averaged means of .335 and .332, and nonzero-effect probabilities of 96.9% and 96.8%. The [model weights](../examples/tutorial/model_weights.csv) retain each chain's terminal marginal-likelihood estimate. The full run used 500 particles in each of two chains for each of 36 models; [results.json](../examples/tutorial/results.json) records the software versions and numerical summaries.

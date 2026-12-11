@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "genma"
-version = "0.1.1"
-description = "Generative meta-analysis of one-degree-of-freedom experimental contrasts"
+version = "0.2.0"
+description = "Generative meta-analysis of experimental evidence"
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
@@ -23,6 +23,7 @@ Documentation = "https://github.com/brain-body-cognition/GenMA/tree/main/docs"
 Issues = "https://github.com/brain-body-cognition/GenMA/issues"
 
 [project.optional-dependencies]
+hard = ["harmonised-research-data==0.3.0"]
 bayesian = [
   "pymc>=5.16",
   "pytensor>=2.25",

@@ -1,4 +1,10 @@
-# Validation, 10 December 2026
+# Validation of the generative model
+
+The simulations test how well GenMA recovers effects when experiments vary in design sensitivity and reporting, not just whether the computations run. Three findings stand out:
+
+- With half the measured sensitivity ratios hidden, the model recovers a generating mean of 0.40 outcome SDs closely across the simulated studies. The fixed-correlation conversion performs substantially worse in these held-out covariance geometries.
+- When every sensitivity ratio is hidden, changing the prior centre changes estimated means appreciably (from 0.26 to 0.64). Tests alone do not identify the outcome-scale effect.
+- The signed-test sampling law is well calibrated in the tested paired and fully repeated factorial designs. The approximation for the estimated factorial sensitivity ratio produces intervals that are too narrow for a stressed covariance geometry.
 
 These checks use participant-level normal simulations and a split of the
 public covariance archive by publication. See [stable likelihood integration](numerical-likelihood.md) for further numerical tests of extreme t statistics, measured κ and marginal likelihoods. The seed is 20261210. Run:
@@ -20,7 +26,7 @@ python -m pip install -e '.[plots]'
 python validation/plot.py
 ```
 
-The [plotting script](../validation/plot.py) renders the figures below in PNG format.
+The [plotting script](../validation/plot.py) renders the figures below in PNG and vector PDF formats.
 
 ## Numerical verification
 

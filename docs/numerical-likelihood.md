@@ -133,7 +133,7 @@ estimator. Each fit converged.
 | Simulation walkthrough | .375950 | .375855 | .101222 | .101136 |
 
 The tutorial posterior files remain the archived runs identified by
-their seeds and source versions. The earlier matched MetaLab exact-t comparison
+their seeds and source versions. The cloud MetaLab exact-t comparison
 already used wider scale integration for large tests; its reported
 comparison is not overturned by the package repair. The changes here
 improve the general default likelihood used for new fits.
@@ -185,6 +185,8 @@ passed all 43 new numerical, sensitivity and transport tests before
 the final precision-only repair. The repaired wheel was rebuilt,
 installed and checked in both clean environments.
 
-The pre-release numerical tests used version 0.1.0; the v0.1.1 release contains the same validated estimator source.
+Final tested wheel: `genma-0.1.0-py3-none-any.whl`, 45,633 bytes,
+SHA-256
+`928bf8238d151184191bb2b576e96e6bb43154b18c4b53bb653119331eb97397`.
 On the repaired installed wheel, the descriptive reporting parity and
 numerical likelihood Op regressions both passed in 39.65 seconds.

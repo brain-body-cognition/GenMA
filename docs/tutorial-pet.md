@@ -2,7 +2,7 @@
 
 People find a target faster in parts of a display where it has often appeared before. How large is this learned search advantage, and how much of it survives adjustment for publication bias?
 
-[Giménez-Fernández et al. (2022)](https://doi.org/10.3758/s13423-021-02025-5) synthesised 42 experiments from 23 articles on probabilistic cueing. Lindsay (2026), *Publication Bias Corrections Fail for Within-Participant Standardised Mean Differences* (manuscript in preparation), reanalysed the biased-training phase in Study 2 of this methods manuscript. The apparent publication-bias correction changes dramatically with the choice of standard error.
+[Giménez-Fernández et al. (2022)](https://doi.org/10.3758/s13423-021-02025-5) synthesised 42 experiments from 23 articles on probabilistic cueing. [Lindsay (2026), *Publication Bias Corrections Fail for Within-Participant Standardised Mean Differences*](https://github.com/shanelindsay/pet/blob/81380c6c290d2ed28c0870610b73dd295dd52210/manuscript/manuscript.qmd) reanalysed the biased-training phase in Study 2 of the methods manuscript. The apparent publication-bias correction changes dramatically with the choice of standard error.
 
 ## 1. Load the studies
 
@@ -76,7 +76,7 @@ The GenMA model-averaged estimate is close to modified-SE RoBMA's, but its credi
 
 The archived RoBMA results contain these family probabilities and the overall effect posterior, but no separate effect summaries for each family.
 
-Differences between the four family means account for 49% of GenMA's posterior variance. Reweighting the saved GenMA draws to match RoBMA's family probabilities narrows the credible interval from [.621, 1.315] to [.954, 1.320]. This isolates the influence of model probabilities; the remaining differences reflect the models, likelihoods and priors. Conventional RoBMA also assigns 2.65% probability to an exactly zero effect, so its 95% credible interval reaches zero. The conventional-SE significance thresholds retained in the normal selection likelihood account for much of the difference in model probabilities.
+Differences between the four family means account for 49% of GenMA's posterior variance. Reweighting the saved GenMA draws to match RoBMA's family probabilities narrows the credible interval from [.621, 1.315] to [.954, 1.320]. This isolates the influence of model probabilities; the remaining differences reflect the models, likelihoods and priors. Conventional RoBMA also assigns 2.65% probability to an exactly zero effect, so its 95% credible interval reaches zero.
 
 ## 5. Predict a new experiment
 
@@ -103,9 +103,7 @@ python -m pip install -e '.[bayesian,plots]'
 python examples/pet_tutorial/run.py
 ```
 
-The [script](../examples/pet_tutorial/run.py) refits GenMA and independently verifies the paper's conventional REML estimate and confidence interval against the included study data. The RoBMA and PET–PEESE estimates are saved outputs from the PET paper rather than new runs, so no R RoBMA or JAGS installation is needed. The [results](../examples/pet_tutorial/results.json) record all GenMA estimates and independent-chain summaries, and the script saves weighted joint posterior and predictive draws when rerun.
-
-The release includes the transformed study table and the comparator extracts needed to run this tutorial. The source workbook is linked below.
+The [script](../examples/pet_tutorial/run.py) refits GenMA and independently verifies the paper's conventional REML estimate and confidence interval against the included study data. The RoBMA and PET–PEESE estimates are saved outputs from the PET paper rather than new runs, so no R RoBMA or JAGS installation is needed. The [results](../examples/pet_tutorial/results.json) record all GenMA estimates and independent-chain summaries, and the run writes weighted joint posterior and predictive draws.
 
 ## Data and methods
 
@@ -120,6 +118,6 @@ A paired raw-score standardised effect would need separate condition SDs and the
 ### Source files
 
 - Original research: Giménez-Fernández, T., Luque, D., Shanks, D. R., & Vadillo, M. A. (2022). *Is probabilistic cuing of visual search an inflexible attentional habit? A meta-analytic review*. Psychonomic Bulletin & Review, 29, 521–529. [DOI](https://doi.org/10.3758/s13423-021-02025-5), [CC BY 4.0 data archive](https://osf.io/xejh7/).
-- Lindsay, S. (2026). *Publication Bias Corrections Fail for Within-Participant Standardised Mean Differences* (manuscript in preparation). The included [frequentist](../examples/pet_tutorial/pet-paper-frequentist.csv), [RoBMA](../examples/pet_tutorial/pet-paper-robma.csv) and [case summary](../examples/pet_tutorial/pet-paper-case.csv) extracts preserve the numerical comparator results.
+- PET methods manuscript and prepared release, pinned commit [81380c6](https://github.com/shanelindsay/pet/tree/81380c6c290d2ed28c0870610b73dd295dd52210): [study data](https://github.com/shanelindsay/pet/blob/81380c6c290d2ed28c0870610b73dd295dd52210/release/data/probabilistic_cuing.csv), [frequentist saved results](https://github.com/shanelindsay/pet/blob/81380c6c290d2ed28c0870610b73dd295dd52210/release/outputs/reanalysis/study2_empirical_vst.csv), [RoBMA saved results](https://github.com/shanelindsay/pet/blob/81380c6c290d2ed28c0870610b73dd295dd52210/release/outputs/reanalysis/study2_robma_saved.csv), [case summary](https://github.com/shanelindsay/pet/blob/81380c6c290d2ed28c0870610b73dd295dd52210/release/outputs/reanalysis/study2_cases.csv). The [local excerpts](../examples/pet_tutorial/) preserve the exact numerical results for this case.
 
 The full GenMA model set comprises 36 models, with 750 particles in each of two SMC chains for each sampled model (52,501 particles including one analytically evaluated null model). The independent chain estimates of the model-averaged mean were 1.085 and 1.089; the largest difference in terminal log marginal likelihood was .324.

@@ -24,7 +24,7 @@ fit = fit_re_mle(studies[cols])
 print(fit["mu_hat"], fit["tau_hat"])
 ```
 
-The saved fast fit (penalised maximum likelihood) estimates mean interaction μ = **0.980** outcome SDs and between-study SD τ = **0.760**. The estimated median population error ratio is 1.519. The updated likelihood returns μ = .979 and τ = .756 for these inputs (see [numerical validation](numerical-likelihood.md#existing-worked-examples)). The comparison below uses the saved results.
+The fast random-effects fit estimates a mean interaction of about **0.98 outcome SDs**, with a between-study SD of 0.76. The estimated median sensitivity ratio is 1.52. The plots and comparison use the [saved benchmark results](numerical-likelihood.md#existing-worked-examples).
 
 ## 3. Model-average over scientific and bias models
 
@@ -83,7 +83,7 @@ print(prediction["assurance"])
 print(prediction["delta_interval"])
 ```
 
-A new study has a **56.6%** posterior predictive probability of a significant two-sided test at α = .05. Its underlying effect has median 0.328 and a 95% predictive interval [−0.629, 1.182] outcome SDs. The interval for a fresh study's true effect is wider than the interval for the population mean because study effects vary.
+A new study has a **57%** posterior predictive probability of a significant two-sided test at α = .05. Its underlying effect has median 0.33 and a 95% predictive interval [−0.63, 1.18] outcome SDs. The interval for a fresh study's true effect is wider than the interval for the population mean because study effects vary.
 
 ![Posterior effect density and predictive distribution of a new test](../examples/opencog_tutorial/prediction.png)
 
@@ -94,7 +94,7 @@ python -m pip install -e '.[bayesian,plots]'
 python examples/opencog_tutorial/run.py
 ```
 
-The [script](../examples/opencog_tutorial/run.py) downloads and verifies the pinned archive CSV, extracts only these five cohorts, computes their signed tests and κ values and fits both models. Pass a local copy of the same pinned archive with `--archive`. It saves the [numerical results](../examples/opencog_tutorial/results.json), [model weights](../examples/opencog_tutorial/model_weights.csv), weighted joint posterior particles and predictive draws. Once the fit has generated its draw files, redraw the figures with `python examples/opencog_tutorial/plot.py`.
+The [script](../examples/opencog_tutorial/run.py) downloads and verifies the pinned archive CSV, extracts only these five cohorts, computes their signed tests and κ values and fits both models. Pass a local copy of the same pinned archive with `--archive`. It saves the [numerical results](../examples/opencog_tutorial/results.json), [model weights](../examples/opencog_tutorial/model_weights.csv), weighted joint posterior particles and predictive draws. Redraw the figures without refitting with `python examples/opencog_tutorial/plot.py`.
 
 ## Data and methods
 

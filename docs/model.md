@@ -1,11 +1,12 @@
 # Model and inputs
 
-GenMA synthesises one-degree-of-freedom contrasts on an outcome scale. The
-population effect δ is a signed contrast of means divided by a reference SD.
-The ratio κ is the contrast-error SD divided by the reference SD. At
-given n_eff and δ, a smaller κ makes the contrast more sensitive. The
-noncentrality parameter of the signed t test is √n_eff δ/κ. Study effects
-are drawn from Normal(μ, τ²).
+GenMA synthesises one-degree-of-freedom contrasts on a common outcome scale. Its central distinction is between the effect itself and the experimental design's ability to detect it. For example, pairing measurements can make a difference more precise without changing the average difference or the variability of the individual measurements.
+
+The population effect δ is the signed contrast of means divided by a reference outcome SD, such as the root-mean-square of two condition SDs. The sensitivity ratio κ is the contrast-error SD divided by that reference SD. At the same effective sample size and effect, a smaller κ makes the contrast easier to detect. κ is a ratio of SDs, not a correlation. For independent groups under the pooled common-variance model κ=1 and design precision is represented by the effective sample size, n_eff. The noncentrality parameter of the signed t test is √n_eff δ/κ. Study effects are drawn from Normal(μ, τ²).
+
+Tests reveal the effect relative to design sensitivity. If repeated-measures studies report only tests, the absolute outcome-scale effect depends on assumptions about sensitivity. Studies with measured covariance help calibrate those assumptions, as the [validation results](validation.md#all-test-only-prior-sensitivity) illustrate.
+
+The [five-study HaRD example](hard-roundtrip.md) shows how reported statistics and their scientific context can be recorded and synthesised together. The numerical row examples below illustrate the likelihood itself.
 
 ## Generative maximum likelihood and conventional REML
 
