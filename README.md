@@ -67,6 +67,14 @@ Try [GenMA Lab](https://brain-body-cognition.github.io/genma-lab/) to explore ex
 
 [Data examples](docs/data.md) | [Sensitivity to design information](docs/sensitivity.md) | [Validation figures and tests](docs/validation.md)
 
+## Companion projects
+
+| Project | Purpose |
+| --- | --- |
+| <a href="https://github.com/brain-body-cognition/hard"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/brain-body-cognition/hard/main/docs/assets/logos/hard-lockup-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/brain-body-cognition/hard/main/docs/assets/logos/hard-lockup-light.svg"><img src="https://raw.githubusercontent.com/brain-body-cognition/hard/main/docs/assets/logos/hard-lockup-light.svg" width="116" alt="HaRD"></picture></a> | Shared specification and Python tools for research data, study designs and statistical results. |
+| <a href="https://github.com/brain-body-cognition/hera"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/brain-body-cognition/hera/main/docs/assets/logos/hera-lockup-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/brain-body-cognition/hera/main/docs/assets/logos/hera-lockup-light.svg"><img src="https://raw.githubusercontent.com/brain-body-cognition/hera/main/docs/assets/logos/hera-lockup-light.svg" width="116" alt="HERA"></picture></a> | Harmonised reading research, linking readers, words, text, fixations and experimental outcomes across languages. |
+| <a href="https://github.com/brain-body-cognition/harp"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/brain-body-cognition/harp/main/docs/assets/logos/harp-lockup-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/brain-body-cognition/harp/main/docs/assets/logos/harp-lockup-light.svg"><img src="https://raw.githubusercontent.com/brain-body-cognition/harp/main/docs/assets/logos/harp-lockup-light.svg" width="116" alt="HARP"></picture></a> | Harmonised respiratory physiology, linking recordings, breath cycles, experimental tasks and behavioural outcomes. |
+
 ## Citation and licence
 
 Cite GenMA using [CITATION.cff](CITATION.cff) and the [Zenodo software archive](https://doi.org/10.5281/zenodo.25061365). Author ORCID: [0000-0002-0068-3468](https://orcid.org/0000-0002-0068-3468). Software: [MIT](LICENSE). Adapted research data and analytical outputs: [attribution and licences](DATA-ATTRIBUTION.md).
