@@ -1,6 +1,6 @@
-# <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/brain-body-cognition/GenMA/main/docs/assets/logos/genma-lockup-dark.svg"><img src="https://raw.githubusercontent.com/brain-body-cognition/GenMA/main/docs/assets/logos/genma-lockup-light.svg" height="54" alt="GenMA"></picture> — Generative Meta-Analysis
+# <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/brain-body-cognition/GenMA/main/docs/assets/logos/genma-lockup-dark.svg"><img src="https://raw.githubusercontent.com/brain-body-cognition/GenMA/main/docs/assets/logos/genma-lockup-light.svg" height="54" alt="GenMA"></picture>
 
-GenMA is a Python framework for synthesising evidence by modelling how study results are generated. It brings experimental design, measurement, sampling, statistical reporting and publication selection into a common model of the scientific effect.
+GenMA (Generative Meta-Analysis) is a Python framework for synthesising evidence by modelling how study results are generated. It brings experimental design, measurement, sampling, statistical reporting and publication selection into a common model of the scientific effect.
 
 It supports one-degree-of-freedom contrasts in independent-groups, repeated-measures and factorial experiments, with tools for estimation, publication-bias adjustment and prediction.
 
